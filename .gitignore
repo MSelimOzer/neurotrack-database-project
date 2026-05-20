@@ -1,0 +1,23 @@
+# Environment / secrets
+.env
+*.env
+config.php
+
+# Dependencies
+vendor/
+node_modules/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs / temporary files
+*.log
+*.tmp
+*.bak
+
+# Local XAMPP/database runtime files
+xampp/
+mysql/data/

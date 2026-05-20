@@ -158,5 +158,5 @@ This project was developed for educational purposes as a complete database syste
 
 ## Contributors
 
-- Zehra Nehir Durak
 - Mustafa Selim Özer
+- Zehra Nehir Durak
